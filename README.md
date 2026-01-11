@@ -33,13 +33,13 @@ A collection of resources for building websites (for cheap!)
 
 ***
 ### Frontend Frameworks 
-Learn HTML >> how structure is built 
-Learn CSS >> how design comes alive 
-Learn JavaScript >> how logic runs 
-Learn the DOM >> how pages react 
-Lean APIs >> how data shows up 
-Learn Accessibility >> how everyone can use it 
-Learn Performance >> how pages feel fast 
-Learn Git >> how to version your craft 
-Learn Debugging >> how to fix what breaks 
-Learn UX/UI >> how to make it feel right 
+Learn HTML >> how structure is built <br>
+Learn CSS >> how design comes alive <br>
+Learn JavaScript >> how logic runs <br>
+Learn the DOM >> how pages react <br>
+Lean APIs >> how data shows up <br>
+Learn Accessibility >> how everyone can use it <br>
+Learn Performance >> how pages feel fast <br>
+Learn Git >> how to version your craft <br>
+Learn Debugging >> how to fix what breaks <br>
+Learn UX/UI >> how to make it feel right <br>
